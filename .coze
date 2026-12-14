@@ -1,0 +1,9 @@
+[project]
+requires = ["nodejs-24"]
+project_type = "web"
+project_id = "7722694665522315306"
+app_id = "7722725018093977609"
+
+[deploy]
+build = ["bash", "./scripts/build.sh"]
+run = ["bash", "./scripts/start.sh"]
