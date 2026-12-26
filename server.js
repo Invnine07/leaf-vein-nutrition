@@ -16,8 +16,8 @@ const path = require('path');
 const PORT = Number(process.env.DEPLOY_RUN_PORT || process.env.PORT || 3000);
 const ROOT = __dirname;
 
-/* ↓↓↓ 把你的智谱 Key 换到这一行 ↓↓↓ */
-const API_KEY = process.env.ZHIPU_API_KEY || 'aed5260b98344161a1a1ca2f3cf8115b.JUvDKhvspIcAUCpg';
+/* API Key 只从环境变量读取（见 .env.example），不写死在代码里 */
+const API_KEY = process.env.ZHIPU_API_KEY || '';
 
 const ZHIPU_URL = process.env.ZHIPU_URL || 'https://open.bigmodel.cn/api/paas/v4/chat/completions';
 
@@ -656,6 +656,16 @@ const server = http.createServer(async (req, res) => {
     res.flushHeaders && res.flushHeaders();
 
     const send = (obj) => { res.write('data: ' + JSON.stringify(obj) + '\n\n'); };
+
+    if (!API_KEY) {
+      send({
+        type: 'error',
+        reply: '服务端还没有配置 ZHIPU_API_KEY，请按 .env.example 配置后重启服务。',
+        message: 'missing ZHIPU_API_KEY',
+      });
+      res.end();
+      return;
+    }
 
     try {
       const out = await processChat(payload, {
