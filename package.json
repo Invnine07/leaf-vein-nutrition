@@ -1,0 +1,30 @@
+{
+  "name": "leaf-vein-nutrition",
+  "version": "1.2.0",
+  "private": true,
+  "description": "叶脉营养 · 面向慢病与体重管理人群的 AI 营养师（RAG + Function Calling + SSE 流式）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,html,json,md}\""
+  },
+  "keywords": [
+    "ai",
+    "nutrition",
+    "rag",
+    "function-calling",
+    "sse"
+  ],
+  "author": "叶脉营养团队",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "prettier": "^3.3.3"
+  }
+}

@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="叶脉营养团队" />
+  <title>叶脉营养 Leaf Vein Nutrition</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <style type="text/css">@page { size: A4; margin: 20mm 16mm; }
+body {
+font-family: "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif;
+font-size: 10.5pt; line-height: 1.75; color: #1f2a24;
+}
+h1 {
+font-size: 19pt; color: #1f6b4a; border-left: 6px solid #2e8b62;
+padding: 4px 0 4px 12px; margin: 26px 0 14px; page-break-after: avoid;
+}
+h1:first-child { margin-top: 0; }
+h2 { font-size: 13.5pt; color: #22684a; margin: 20px 0 8px; page-break-after: avoid;
+border-bottom: 1px solid #d8e6dd; padding-bottom: 4px; }
+h3 { font-size: 11.5pt; color: #2f6b50; margin: 14px 0 6px; page-break-after: avoid; }
+p { margin: 6px 0; text-align: justify; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 9.5pt; page-break-inside: avoid; }
+th { background: #eaf4ee; color: #1c5a3e; font-weight: 600; text-align: left; }
+th, td { border: 1px solid #cfe0d6; padding: 5px 8px; vertical-align: top; }
+tr:nth-child(even) td { background: #f8fcfa; }
+code { font-family: "Noto Sans Mono CJK SC", monospace; background: #f2f7f4; padding: 1px 4px;
+border-radius: 3px; font-size: 9.5pt; color: #1f5c40; }
+pre { background: #f5f8f6; border: 1px solid #dbe8e0; border-left: 4px solid #59a37c;
+padding: 8px 10px; border-radius: 4px; font-size: 8.4pt; line-height: 1.5;
+white-space: pre-wrap; word-wrap: break-word; page-break-inside: avoid; }
+pre code { background: none; padding: 0; color: #23362c; }
+blockquote { border-left: 4px solid #9ec9b2; margin: 10px 0; padding: 4px 12px; color: #40564a;
+background: #f6faf8; }
+ul, ol { margin: 6px 0 6px 0; padding-left: 22px; }
+li { margin: 3px 0; }
+hr { border: none; border-top: 1px solid #dde8e1; margin: 18px 0; }
+a { color: #2e8b62; text-decoration: none; }
+header.title { text-align: center; margin-bottom: 18px; }
+header.title h1 { border: none; font-size: 24pt; padding: 0; margin: 0 0 6px; text-align: center; }
+header.title .subtitle { font-size: 13pt; color: #4a6b58; }
+header.title .author, header.title .date { font-size: 10pt; color: #6a8577; }
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">叶脉营养 Leaf Vein Nutrition</h1>
+<p class="subtitle">AI 营养师 —— 参赛技术文档</p>
+<p class="author">叶脉营养团队</p>
+<p class="date">2026 年 12 月</p>
+</header>
+<h1 id="一项目概述">一、项目概述</h1>
+<h2 id="项目背景">1.1 项目背景</h2>
+<p>中国成人糖尿病患病率已达 11.9%，患者约 1.48 亿，而知晓率仅 36.7%；成人超重率 34.3%、肥胖率 16.4%。慢病管理的第一道防线是「吃什么、吃多少」，但现实里这道防线几乎全靠患者自己硬扛：</p>
+<ul>
+<li><strong>看不懂</strong>：体检报告给的是指标，没人告诉用户明天三餐怎么吃；</li>
+<li><strong>记不住</strong>：传统饮食记录要逐项搜索食物、称重、填克数，平均坚持不到三天；</li>
+<li><strong>问不到</strong>：通用大模型能讲营养学，却不知道「你刚吃了什么」「你今天还剩多少热量额度」。</li>
+</ul>
+<p>叶脉营养（Leaf Vein Nutrition）就是针对这三个问题做的对话式 AI 营养师：<strong>拍一张照片、说一句话</strong>，剩下的识别、查表、计算、记账、建议，全部由 AI 完成。</p>
+<h2 id="项目目标">1.2 项目目标</h2>
+<table>
+<thead>
+<tr class="header">
+<th>目标</th>
+<th>量化口径</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>降低记录成本</td>
+<td>一次餐食记录从 3 分钟（搜索+称重+填表）压缩到 5 秒（拍照或一句话）</td>
+</tr>
+<tr class="even">
+<td>保证数据可信</td>
+<td>热量与营养素必须来自本地营养库或明确公式，不允许模型凭空编造</td>
+</tr>
+<tr class="odd">
+<td>覆盖慢病场景</td>
+<td>营养库同时提供 GI（血糖生成指数）与嘌呤字段，对应糖尿病与痛风两类高频需求</td>
+</tr>
+<tr class="even">
+<td>过程可解释</td>
+<td>用户能看到「AI 正在查营养库」，能看到每一次工具调用的结果</td>
+</tr>
+<tr class="odd">
+<td>隐私合规</td>
+<td>健康档案与饮食记录只存浏览器本地，不上传、不落库、无需注册</td>
+</tr>
+</tbody>
+</table>
+<h2 id="交付形态">1.3 交付形态</h2>
+<p>一个可公网访问的 Web 应用，三页闭环：</p>
+<ol type="1">
+<li><strong>首页</strong> <code>index.html</code>：品牌引导，说明产品价值，一键进入建档；</li>
+<li><strong>建立档案</strong> <code>profile.html</code>：身高、体重、年龄、性别、活动量、目标（减脂/控糖/增肌/维持）、疾病标签；</li>
+<li><strong>营养师工作台</strong> <code>chat.html</code>：对话式主界面 + 当日饮食档案 + 历史记录 + 日报/周报。</li>
+</ol>
+<p>在线演示地址：<code>https://76c5yp54h3.coze.site</code>（免登录，无需测试账号）。</p>
+<h2 id="核心功能清单">1.4 核心功能清单</h2>
+<table>
+<thead>
+<tr class="header">
+<th>编号</th>
+<th>功能</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>F1</td>
+<td>餐食照片识别</td>
+<td>上传照片，视觉模型识别菜品与份量并估算热量</td>
+</tr>
+<tr class="even">
+<td>F2</td>
+<td>自然语言记账</td>
+<td>「今天早饭吃了一个包子和一杯豆浆」直接折算克数并入档</td>
+</tr>
+<tr class="odd">
+<td>F3</td>
+<td>本地营养库检索</td>
+<td>117 条高频中式食物，含热量/蛋白/碳水/脂肪/GI/嘌呤/常见份量</td>
+</tr>
+<tr class="even">
+<td>F4</td>
+<td>每日热量目标计算</td>
+<td>Mifflin-St Jeor 公式，结合活动量与目标</td>
+</tr>
+<tr class="odd">
+<td>F5</td>
+<td>剩余额度问答</td>
+<td>「我晚餐还能吃多少」结合当日已摄入实时作答</td>
+</tr>
+<tr class="even">
+<td>F6</td>
+<td>流式对话与思考可视化</td>
+<td>思考气泡 → 工具状态条 → 逐字渲染</td>
+</tr>
+<tr class="odd">
+<td>F7</td>
+<td>当日档案与历史</td>
+<td>热量进度条、三餐分组、按天查看历史</td>
+</tr>
+<tr class="even">
+<td>F8</td>
+<td>日报 / 周报生成</td>
+<td>一键汇总当日或近 7 日饮食并给出改进建议</td>
+</tr>
+<tr class="odd">
+<td>F9</td>
+<td>安全兜底</td>
+<td>医疗免责、上游失败兜底、源码越权拦截</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="二需求分析">二、需求分析</h1>
+<h2 id="用户画像">2.1 用户画像</h2>
+<table>
+<thead>
+<tr class="header">
+<th>画像</th>
+<th>特征</th>
+<th>核心诉求</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>新确诊的 2 型糖尿病患者</td>
+<td>40–65 岁，拿到诊断书很慌，不会算碳水</td>
+<td>「我这样吃行不行」的即时判断</td>
+</tr>
+<tr class="even">
+<td>痛风 / 高尿酸人群</td>
+<td>30–50 岁，知道要忌口但记不住哪些食物嘌呤高</td>
+<td>食物能不能吃、能吃多少</td>
+</tr>
+<tr class="odd">
+<td>减重人群</td>
+<td>20–40 岁，办过健身卡、用过记录 App 但放弃了</td>
+<td>记录要足够快，反馈要及时</td>
+</tr>
+<tr class="even">
+<td>体检异常人群</td>
+<td>体检报告有箭头，想先靠饮食调整</td>
+<td>一份可执行的每日安排</td>
+</tr>
+</tbody>
+</table>
+<h2 id="典型使用场景">2.2 典型使用场景</h2>
+<p><strong>场景 A（拍照记账）</strong>：中午点了一份红烧肉盖饭，拍张照发给营养师。系统识别出「红烧肉 150g + 米饭 200g」，算出约 690 kcal，写入今日记录，并提示「今天脂肪已到 78%，晚餐建议清淡、以蔬菜和优质蛋白为主」。</p>
+<p><strong>场景 B（口语记账）</strong>：早上来不及拍照，打字「今天早饭吃了一个包子和一杯豆浆」。系统通过工具调用查营养库，折算成「包子 100g + 豆浆 250ml」，记录并评价「蛋白够，但缺少蔬菜，建议加一个鸡蛋或一份凉菜」。</p>
+<p><strong>场景 C（额度问答）</strong>：下午 4 点问「我晚餐还能吃多少」。系统读当日累计 1180 kcal、档案目标 1800 kcal，回答「还剩约 620 kcal，建议 200g 杂粮饭 + 150g 清蒸鱼 + 一份炒青菜」。</p>
+<p><strong>场景 D（忌口咨询）</strong>：档案里勾了「高尿酸」，问「能吃虾吗」。检索营养库中虾的嘌呤字段（中高），回答「急性期避免，缓解期每周不超过 1 次、每次 50g 以内，可换成鸡蛋或低脂奶」。</p>
+<h2 id="功能需求">2.3 功能需求</h2>
+<table>
+<thead>
+<tr class="header">
+<th>编号</th>
+<th>需求</th>
+<th>优先级</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R1</td>
+<td>支持文字与图片两种输入</td>
+<td>必须</td>
+</tr>
+<tr class="even">
+<td>R2</td>
+<td>输出必须包含本餐热量与食物摘要</td>
+<td>必须</td>
+</tr>
+<tr class="odd">
+<td>R3</td>
+<td>能记录并展示当日累计热量与三餐明细</td>
+<td>必须</td>
+</tr>
+<tr class="even">
+<td>R4</td>
+<td>能依据个人档案计算每日热量目标</td>
+<td>必须</td>
+</tr>
+<tr class="odd">
+<td>R5</td>
+<td>回答要引用营养库数据，不能编造</td>
+<td>必须</td>
+</tr>
+<tr class="even">
+<td>R6</td>
+<td>对话要有流式输出与思考状态</td>
+<td>必须</td>
+</tr>
+<tr class="odd">
+<td>R7</td>
+<td>生成日报 / 周报</td>
+<td>应当</td>
+</tr>
+<tr class="even">
+<td>R8</td>
+<td>历史记录可回看</td>
+<td>应当</td>
+</tr>
+</tbody>
+</table>
+<h2 id="非功能需求">2.4 非功能需求</h2>
+<table>
+<thead>
+<tr class="header">
+<th>维度</th>
+<th>要求</th>
+<th>实现方式</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>性能</td>
+<td>首屏 &lt; 1s，首字返回 &lt; 2s</td>
+<td>静态页面无构建、无外链依赖；SSE 流式，模型一出字即渲染</td>
+</tr>
+<tr class="even">
+<td>可用性</td>
+<td>上游异常不白屏</td>
+<td>固定兜底文案 + 前端错误气泡 + 超时控制</td>
+</tr>
+<tr class="odd">
+<td>安全</td>
+<td>密钥与源码不可通过公网读取</td>
+<td>静态服务 403 守卫</td>
+</tr>
+<tr class="even">
+<td>隐私</td>
+<td>健康数据不出本机</td>
+<td>仅 <code>localStorage</code>，无账号、无上报</td>
+</tr>
+<tr class="odd">
+<td>成本</td>
+<td>演示期费用可控</td>
+<td>使用免费额度模型 GLM-4-Flash / GLM-4V-Flash；RAG 在本地完成，不产生额外调用</td>
+</tr>
+<tr class="even">
+<td>可维护</td>
+<td>无第三方运行时依赖</td>
+<td>Node 原生 <code>http</code>，单文件 700 行，分节注释</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="三系统架构设计">三、系统架构设计</h1>
+<h2 id="总体架构">3.1 总体架构</h2>
+<pre><code>┌──────────────────────────────────────────────────────────────┐
+│                        浏览器（前端）                          │
+│  index.html  ─▶  profile.html  ─▶  chat.html                 │
+│            localStorage：档案 / 饮食记录 / 会话历史             │
+│  streamPost() 解析 SSE  ──  delta / tool / done / error       │
+└───────────────────────────────┬──────────────────────────────┘
+                                │ POST /api/chat（SSE）
+┌───────────────────────────────▼──────────────────────────────┐
+│                 Node 接入层 server.js（零依赖）                 │
+│  ① RAG 预检索   foods.json → bigram 打分 → Top-4              │
+│  ② 提示词组装   人设 + 档案 + 检索结果 + 工具说明 + 安全边界      │
+│  ③ 智能体循环   streamOnce() → tool_calls → execTool() → 回填   │
+│  ④ 结果收尾     剥离隐藏标记 → done 事件                        │
+│  /api/health   健康检查      serveStatic  静态资源 + 403 守卫   │
+└───────────────────────────────┬──────────────────────────────┘
+                                │ HTTPS，stream: true
+                                ▼
+            智谱开放平台 GLM-4-Flash（文本）/ GLM-4V-Flash（视觉）</code></pre>
+<h2 id="模块划分">3.2 模块划分</h2>
+<table>
+<thead>
+<tr class="header">
+<th>模块</th>
+<th>文件</th>
+<th>职责</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>品牌引导</td>
+<td><code>index.html</code></td>
+<td>产品说明、进入建档</td>
+</tr>
+<tr class="even">
+<td>建档</td>
+<td><code>profile.html</code></td>
+<td>采集档案并写入 <code>localStorage</code>，跳转工作台</td>
+</tr>
+<tr class="odd">
+<td>工作台</td>
+<td><code>chat.html</code></td>
+<td>对话渲染、流式解析、饮食档案、历史、报告</td>
+</tr>
+<tr class="even">
+<td>接入层</td>
+<td><code>server.js</code></td>
+<td>路由、RAG、提示词、模型调用、工具执行、SSE、静态服务</td>
+</tr>
+<tr class="odd">
+<td>知识库</td>
+<td><code>foods.json</code></td>
+<td>117 条食物营养数据</td>
+</tr>
+<tr class="even">
+<td>部署</td>
+<td><code>.coze</code> / <code>scripts/*.sh</code></td>
+<td>构建与启动</td>
+</tr>
+</tbody>
+</table>
+<p><code>server.js</code> 内部分为六段，按注释分隔：① 本地营养库与检索 ② Function Calling 工具 ③ 提示词构造 ④ 流式模型调用 ⑤ 智能体循环 ⑥ HTTP 服务与静态资源。</p>
+<h2 id="核心数据流">3.3 核心数据流</h2>
+<pre><code>用户输入（文字/图片）
+   │
+   ├─▶ retrieveFoods(message, 4)         ← RAG 预检索
+   ├─▶ composeSystemPrompt(payload)      ← 人设 + 档案 + 检索结果 + 工具说明
+   └─▶ processChat(payload, emit)
+          │
+          ├─ round 1: streamOnce(messages, {tools}) 
+          │      ├─ 有 tool_calls → execTool() → push role:&quot;tool&quot; → round 2
+          │      └─ 有 content     → emit.delta() 逐字下发
+          ├─ round 2: 同上（允许再一次工具调用）
+          └─ round 3: tools=null，强制出文本
+   │
+   └─▶ 剥离 [[KCAL:..]] / [[FOOD:..]] → 发 done 事件</code></pre>
+<h2 id="数据模型">3.4 数据模型</h2>
+<p><strong>用户档案（<code>localStorage</code>）</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>字段</th>
+<th>类型</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>height</code> / <code>weight</code></td>
+<td>number</td>
+<td>cm / kg</td>
+</tr>
+<tr class="even">
+<td><code>age</code></td>
+<td>number</td>
+<td>岁</td>
+</tr>
+<tr class="odd">
+<td><code>sex</code></td>
+<td>string</td>
+<td><code>male</code> / <code>female</code></td>
+</tr>
+<tr class="even">
+<td><code>activity</code></td>
+<td>string</td>
+<td>久坐 / 轻度 / 中度 / 高度</td>
+</tr>
+<tr class="odd">
+<td><code>goal</code></td>
+<td>string</td>
+<td>减脂 / 控糖 / 增肌 / 维持</td>
+</tr>
+<tr class="even">
+<td><code>diseases</code></td>
+<td>string[]</td>
+<td>糖尿病 / 高血压 / 高尿酸 / 高血脂</td>
+</tr>
+</tbody>
+</table>
+<p><strong>营养库单条（<code>foods.json</code>）</strong></p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode json"><code class="sourceCode json"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true"></a><span class="fu">{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;米饭&quot;</span><span class="fu">,</span><span class="dt">&quot;alias&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;白米饭&quot;</span><span class="ot">,</span><span class="st">&quot;大米饭&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;kcal&quot;</span><span class="fu">:</span><span class="dv">116</span><span class="fu">,</span><span class="dt">&quot;protein&quot;</span><span class="fu">:</span><span class="fl">2.6</span><span class="fu">,</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true"></a> <span class="dt">&quot;carb&quot;</span><span class="fu">:</span><span class="fl">25.9</span><span class="fu">,</span><span class="dt">&quot;fat&quot;</span><span class="fu">:</span><span class="fl">0.3</span><span class="fu">,</span><span class="dt">&quot;gi&quot;</span><span class="fu">:</span><span class="st">&quot;高&quot;</span><span class="fu">,</span><span class="dt">&quot;purine&quot;</span><span class="fu">:</span><span class="st">&quot;低&quot;</span><span class="fu">,</span><span class="dt">&quot;portion&quot;</span><span class="fu">:</span><span class="st">&quot;一碗 200g&quot;</span><span class="fu">,</span><span class="dt">&quot;cat&quot;</span><span class="fu">:</span><span class="st">&quot;主食&quot;</span><span class="fu">}</span></span></code></pre></div>
+<p><strong>饮食记录单条（<code>localStorage</code>）</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>字段</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>date</code> / <code>meal</code></td>
+<td>日期 / 餐次（早/午/晚/加餐）</td>
+</tr>
+<tr class="even">
+<td><code>food</code></td>
+<td>食物摘要，如「红烧肉 150g」</td>
+</tr>
+<tr class="odd">
+<td><code>kcal</code></td>
+<td>本餐热量</td>
+</tr>
+<tr class="even">
+<td><code>time</code></td>
+<td>记录时间</td>
+</tr>
+</tbody>
+</table>
+<h2 id="接口设计">3.5 接口设计</h2>
+<table>
+<thead>
+<tr class="header">
+<th>方法</th>
+<th>路径</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><code>/api/health</code></td>
+<td>返回 <code>{&quot;ok&quot;:true,&quot;foods&quot;:117}</code></td>
+</tr>
+<tr class="even">
+<td><code>POST</code></td>
+<td><code>/api/chat</code></td>
+<td>对话主接口，<code>text/event-stream</code> 响应</td>
+</tr>
+<tr class="odd">
+<td><code>GET</code></td>
+<td><code>/</code>、<code>/chat.html</code>、<code>/profile.html</code>、<code>/foods.json</code></td>
+<td>静态资源</td>
+</tr>
+</tbody>
+</table>
+<p><code>POST /api/chat</code> 请求体关键字段：<code>message</code>（文本）、<code>image_base64</code>（可选图片）、<code>profile</code>（档案）、<code>history</code>（多轮上下文）、<code>action</code>（可选，<code>recipe</code> / <code>summary</code> / <code>report</code> 等专用任务）。</p>
+<p>SSE 事件协议：</p>
+<table>
+<thead>
+<tr class="header">
+<th><code>type</code></th>
+<th>字段</th>
+<th>前端行为</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>delta</code></td>
+<td><code>text</code></td>
+<td>追加到当前气泡，80ms 节流渲染 Markdown</td>
+</tr>
+<tr class="even">
+<td><code>tool</code></td>
+<td><code>name</code> <code>label</code> <code>status</code> <code>detail</code></td>
+<td>显示/更新工具状态条</td>
+</tr>
+<tr class="odd">
+<td><code>done</code></td>
+<td><code>reply</code> <code>kcal</code> <code>food</code> <code>tools</code></td>
+<td>定稿气泡，写入饮食记录</td>
+</tr>
+<tr class="even">
+<td><code>error</code></td>
+<td><code>reply</code> <code>message</code></td>
+<td>显示兜底文案与错误提示</td>
+</tr>
+</tbody>
+</table>
+<h2 id="部署架构">3.6 部署架构</h2>
+<ul>
+<li>部署形态：云端 Node 服务（Coze 云端），<code>.coze</code> 中声明 <code>build</code> 与 <code>run</code> 命令；</li>
+<li><code>build.sh</code> 为空操作（纯静态 + 单文件服务，无需构建）；</li>
+<li><code>start.sh</code> 读取 <code>DEPLOY_RUN_PORT</code> 后 <code>exec node server.js</code>；</li>
+<li>公网地址：<code>https://76c5yp54h3.coze.site</code>，HTTPS 由平台终结。</li>
+</ul>
+<hr />
+<h1 id="四ai-技术方案">四、AI 技术方案</h1>
+<h2 id="模型选型理由">4.1 模型选型理由</h2>
+<table>
+<colgroup>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th>候选</th>
+<th>结论</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>GLM-4-Flash（文本）</td>
+<td><strong>选用</strong></td>
+<td>免费额度覆盖演示用量；原生支持 <code>tools</code>（Function Calling）与 <code>stream</code>；中文营养语境表达自然；响应延迟低</td>
+</tr>
+<tr class="even">
+<td>GLM-4V-Flash（视觉）</td>
+<td><strong>选用</strong></td>
+<td>同平台同协议，图片识别走同一套 SSE 解析逻辑；成本可控</td>
+</tr>
+<tr class="odd">
+<td>更大参数模型</td>
+<td>备选</td>
+<td>通过环境变量 <code>ZHIPU_URL</code> 即可切换，无需改代码；演示期优先考虑成本</td>
+</tr>
+<tr class="even">
+<td>纯前端浏览器推理（WebGPU/Transformers.js）</td>
+<td>未采用</td>
+<td>中文营养问答需要较强指令遵循与工具调用能力，端侧模型在手机端显存与体积不现实；当前方案把「模型」与「知识」解耦，知识留在本地，模型走云端</td>
+</tr>
+</tbody>
+</table>
+<p><strong>一句话选型逻辑</strong>：把「需要算得准的部分」（营养数据、热量公式）放在本地确定性地算，把「需要说得自然的部分」（理解口语、生成建议）交给大模型。模型只负责理解和表达，不负责记数据。</p>
+<h2 id="rag-检索增强">4.2 RAG 检索增强</h2>
+<p><strong>知识源</strong>：<code>foods.json</code>，117 条高频中式食物，覆盖主食 / 蛋白 / 蔬菜 / 水果 / 乳品 / 坚果 / 饮品 / 零食 / 菜肴九类，字段含热量、蛋白、碳水、脂肪、GI、嘌呤、常见份量、别名。</p>
+<p><strong>检索流程</strong>：</p>
+<pre><code>query ─▶ norm() 去空白转小写
+      ─▶ 对每条食物打分：
+           完全命中 name/alias            → 1.00
+           name/alias 包含于 query        → 0.95
+           query 包含 name/alias          → 0.80
+           否则：字符二元组 Jaccard × 0.7  → 0.00–0.70
+      ─▶ 过滤 score ≥ 0.34，按分排序，取 Top-4
+      ─▶ foodLine() 拼成「本地营养库检索结果」段落注入系统提示词</code></pre>
+<p><strong>为什么用字符二元组而不是向量</strong>：中文食物名普遍 2–4 字，「红烧肉」和「红烧排骨」共享「红烧」，「奶茶」和「奶」共享「奶」。在 117 条的规模下，bigram 重合度比语义向量更可控、可解释、零成本；向量检索更适合万级以上条目，届时可平滑替换 <code>retrieveFoods()</code> 而不影响上层。</p>
+<p><strong>防误命中</strong>：曾发现「早饭吃了一个包子」误命中「米饭」——原因是别名表里有单字「饭」。修复为：单字别名不参与包含匹配，仅参与完全匹配。修复后 5 条测试 query 全部命中正确条目，闲聊类 query 无命中（正确不注入）。</p>
+<p><strong>注入策略</strong>：系统提示词中固定写入「以下是本地营养库检索结果，回答涉及热量/营养素时必须优先引用；若本轮无检索结果，不要编造具体数值，改为给通用建议」。这把幻觉从「模型记不记得」变成「检索有没有」。</p>
+<h2 id="function-calling-与智能体循环">4.3 Function Calling 与智能体循环</h2>
+<p>三个工具，全部由模型自主决定何时调用：</p>
+<table>
+<colgroup>
+<col style="width: 25%"></col>
+<col style="width: 25%"></col>
+<col style="width: 25%"></col>
+<col style="width: 25%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th>工具</th>
+<th>入参</th>
+<th>返回</th>
+<th>设计意图</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>search_food</code></td>
+<td><code>query</code></td>
+<td>Top-4 食物营养行</td>
+<td>让模型在首轮 RAG 之外还能按需再查（比如用户连说三种食物）</td>
+</tr>
+<tr class="even">
+<td><code>calc_daily_target</code></td>
+<td><code>weight_kg</code> <code>height_cm</code> <code>age</code> <code>sex</code> <code>activity_level</code> <code>goal</code></td>
+<td>基础代谢、每日目标热量、蛋白建议</td>
+<td>用公式代替心算，避免模型算错数</td>
+</tr>
+<tr class="odd">
+<td><code>log_meal</code></td>
+<td><code>food</code> <code>grams</code> <code>kcal</code> <code>meal_type</code></td>
+<td>本餐热量 + 今日累计</td>
+<td>把「记账」变成结构化写入，前端据此更新进度条</td>
+</tr>
+</tbody>
+</table>
+<p><strong>循环控制</strong>：</p>
+<ul>
+<li>最多 3 轮。第 1、2 轮带 <code>tools</code> 且 <code>tool_choice: &quot;auto&quot;</code>，第 3 轮关闭 <code>tools</code> 强制出文本——既允许「查一下再答」，又防止模型反复调用不收敛。</li>
+<li>流式响应里的 <code>delta.tool_calls</code> 按 <code>index</code> 分组、<code>arguments</code> 字符串增量拼接，拼接完成后 <code>JSON.parse</code>；解析失败时降级为空对象，不中断整轮。</li>
+<li>只有当轮 <code>content</code> 为空且 <code>tool_calls</code> 非空时才继续循环；一旦出现文本就直接收尾。</li>
+<li>工具结果以 <code>role: &quot;tool&quot;</code> 消息回填，模型据此生成最终答复，形成「思考 → 调用 → 观察 → 再思考」的完整 Agent 链路。</li>
+<li>触发条件控制：图片请求走 <code>glm-4v-flash</code>（该模型不支持 <code>tools</code>），专用任务（食谱/总结/报告）走各自提示词，均关闭工具。</li>
+</ul>
+<h2 id="流式输出与可解释性">4.4 流式输出与可解释性</h2>
+<ul>
+<li>服务端以 <code>stream: true</code> 请求上游，用 <code>resp.body.getReader()</code> + <code>TextDecoder</code> 按行解析 <code>data:</code> 行，逐块转成自定义事件下发；</li>
+<li>前端 <code>streamPost()</code> 用 <code>getReader()</code> 解析，遇到非 SSE 响应（例如上游降级为普通 JSON）自动回退 <code>res.json()</code>；</li>
+<li>呈现分三段：<strong>思考气泡</strong>（<code>正在思考中…</code> / <code>正在分析这张食物照片…</code>）→ <strong>工具状态条</strong>（<code>正在查营养库…</code> <code>正在算每日热量目标…</code> <code>正在写入今日记录…</code>）→ <strong>逐字输出</strong>（<code>innerHTML</code> 80ms 节流，避免每字一次重排）。</li>
+</ul>
+<h2 id="提示词工程">4.5 提示词工程</h2>
+<p>系统提示词由 <code>composeSystemPrompt()</code> 拼装，共五段，顺序固定：</p>
+<ol type="1">
+<li><strong>角色与风格</strong>：营养师人设、语气、回答长度上限、禁止事项；</li>
+<li><strong>用户档案</strong>：身高体重、目标、疾病标签（决定忌口与语气）；</li>
+<li><strong>本地营养库检索结果</strong>：RAG 命中的食物行；</li>
+<li><strong>工具使用说明</strong>：三个工具何时用、怎么用、结果如何转述；</li>
+<li><strong>安全边界</strong>：不做诊断、不替代医生、涉及用药与急性症状一律建议就医。</li>
+</ol>
+<p>结构化输出采用隐藏标记兜底：模型在回复末尾输出 <code>[[KCAL:690]]</code>、<code>[[FOOD:红烧肉 150g]]</code>，服务端正则剥离后作为结构化字段放进 <code>done</code> 事件。这样即使某轮工具没调用，前端仍能拿到热量与食物摘要；有工具调用时以工具结果为准（更准）。</p>
+<h2 id="ai-安全与可控性">4.6 AI 安全与可控性</h2>
+<table>
+<thead>
+<tr class="header">
+<th>措施</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>事实来源约束</td>
+<td>营养素数值必须来自营养库或公式，检索无结果时明令「不许编」</td>
+</tr>
+<tr class="even">
+<td>结构化输出</td>
+<td>隐藏标记协议 + 服务端剥离，不依赖自然语言解析</td>
+</tr>
+<tr class="odd">
+<td>医疗边界</td>
+<td>提示词固定写入免责边界；页面底部常驻免责声明</td>
+</tr>
+<tr class="even">
+<td>越权拦截</td>
+<td>静态服务拒绝 <code>server.js</code>、点文件（<code>.coze</code>/<code>.env</code>）、<code>/scripts/*</code>，返回 403</td>
+</tr>
+<tr class="odd">
+<td>失败兜底</td>
+<td>上游超时/401/异常 → 固定兜底文案 + 前端错误气泡，不白屏</td>
+</tr>
+<tr class="even">
+<td>密钥隔离</td>
+<td>API Key 只在服务端环境变量中，不下发到前端</td>
+</tr>
+<tr class="odd">
+<td>隐私</td>
+<td>健康数据仅存浏览器本地</td>
+</tr>
+</tbody>
+</table>
+<h2 id="优化策略与效果">4.7 优化策略与效果</h2>
+<table>
+<thead>
+<tr class="header">
+<th>阶段</th>
+<th>优化</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>从「一次性返回」改为 SSE 流式</td>
+<td>首字可见时间从约 6s 降到 2s 内，用户感知等待大幅缩短</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>从「模型自由发挥」改为 RAG 注入</td>
+<td>热量类回答可追溯到营养库条目，数值一致性明显提升</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>引入三工具 + Agent 循环</td>
+<td>记账从「口头描述」变成结构化写入，前端进度条自动更新</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>别名表去单字误命中</td>
+<td>检索精确率提升，「早饭」类口语不再误判为「米饭」</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>加 403 守卫</td>
+<td>源码与密钥不再可被公网读取</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="五核心功能实现">五、核心功能实现</h1>
+<h2 id="关键代码结构server.js">5.1 关键代码结构（<code>server.js</code>）</h2>
+<table>
+<colgroup>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th>函数</th>
+<th>行数区间</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>norm</code> / <code>bigrams</code> / <code>scoreFood</code> / <code>retrieveFoods</code> / <code>foodLine</code></td>
+<td>50–99</td>
+<td>本地营养库检索</td>
+</tr>
+<tr class="even">
+<td><code>TOOLS</code> / <code>TOOL_LABEL</code> / <code>execTool</code></td>
+<td>101–204</td>
+<td>工具定义与执行</td>
+</tr>
+<tr class="odd">
+<td><code>buildSystemPrompt</code> / <code>composeSystemPrompt</code></td>
+<td>206–360</td>
+<td>提示词构造（人设 + 档案 + RAG + 工具 + 安全）</td>
+</tr>
+<tr class="even">
+<td><code>buildMessages</code></td>
+<td>362–383</td>
+<td>组装 system + history + user（含图片 content 数组）</td>
+</tr>
+<tr class="odd">
+<td><code>streamOnce</code></td>
+<td>385–476</td>
+<td>调用上游、解析 SSE、累积 <code>tool_calls</code></td>
+</tr>
+<tr class="even">
+<td><code>processChat</code></td>
+<td>478–553</td>
+<td>Agent 循环、工具回填、标记剥离</td>
+</tr>
+<tr class="odd">
+<td><code>serveStatic</code> / 路由</td>
+<td>555–697</td>
+<td>静态服务 + 403 守卫 + <code>/api/health</code> + <code>/api/chat</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="流式解析的关键实现">5.2 流式解析的关键实现</h2>
+<p>上游返回的 <code>delta.tool_calls</code> 是分片到达的，同一工具调用的 <code>arguments</code> 会被切成多段字符串。服务端按 <code>index</code> 聚合：</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true"></a><span class="co">// streamOnce 内：把分片的 tool_calls 拼回完整调用</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true"></a><span class="kw">const</span> i <span class="op">=</span> tc<span class="op">.</span><span class="at">index</span> <span class="op">||</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true"></a><span class="kw">const</span> slot <span class="op">=</span> toolCalls[i] <span class="op">||</span> (toolCalls[i] <span class="op">=</span> { <span class="dt">id</span><span class="op">:</span> <span class="st">&#39;&#39;</span><span class="op">,</span> <span class="dt">name</span><span class="op">:</span> <span class="st">&#39;&#39;</span><span class="op">,</span> <span class="dt">arguments</span><span class="op">:</span> <span class="st">&#39;&#39;</span> })<span class="op">;</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true"></a><span class="cf">if</span> (tc<span class="op">.</span><span class="at">id</span>) slot<span class="op">.</span><span class="at">id</span> <span class="op">=</span> tc<span class="op">.</span><span class="at">id</span><span class="op">;</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true"></a><span class="cf">if</span> (tc<span class="op">.</span><span class="at">function</span> <span class="op">&amp;&amp;</span> tc<span class="op">.</span><span class="at">function</span><span class="op">.</span><span class="at">name</span>) slot<span class="op">.</span><span class="at">name</span> <span class="op">+=</span> tc<span class="op">.</span><span class="at">function</span><span class="op">.</span><span class="at">name</span><span class="op">;</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true"></a><span class="cf">if</span> (tc<span class="op">.</span><span class="at">function</span> <span class="op">&amp;&amp;</span> tc<span class="op">.</span><span class="at">function</span><span class="op">.</span><span class="at">arguments</span>) slot<span class="op">.</span><span class="at">arguments</span> <span class="op">+=</span> tc<span class="op">.</span><span class="at">function</span><span class="op">.</span><span class="at">arguments</span><span class="op">;</span></span></code></pre></div>
+<p>前端同理，但协议是自定义的，事件本身是完整 JSON，因此只需按 <code>type</code> 分发：</p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true"></a><span class="co">// chat.html streamPost 内</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true"></a><span class="kw">const</span> reader <span class="op">=</span> res<span class="op">.</span><span class="at">body</span><span class="op">.</span><span class="fu">getReader</span>()<span class="op">;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true"></a><span class="kw">const</span> dec <span class="op">=</span> <span class="kw">new</span> <span class="fu">TextDecoder</span>()<span class="op">;</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true"></a><span class="kw">let</span> buf <span class="op">=</span> <span class="st">&#39;&#39;</span><span class="op">;</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true"></a><span class="cf">while</span> (<span class="kw">true</span>) {</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true"></a>  <span class="kw">const</span> { value<span class="op">,</span> done } <span class="op">=</span> <span class="cf">await</span> reader<span class="op">.</span><span class="fu">read</span>()<span class="op">;</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true"></a>  <span class="cf">if</span> (done) <span class="cf">break</span><span class="op">;</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true"></a>  buf <span class="op">+=</span> dec<span class="op">.</span><span class="fu">decode</span>(value<span class="op">,</span> { <span class="dt">stream</span><span class="op">:</span> <span class="kw">true</span> })<span class="op">;</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true"></a>  <span class="kw">const</span> parts <span class="op">=</span> buf<span class="op">.</span><span class="fu">split</span>(<span class="st">&#39;</span><span class="sc">\n\n</span><span class="st">&#39;</span>)<span class="op">;</span></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true"></a>  buf <span class="op">=</span> parts<span class="op">.</span><span class="fu">pop</span>()<span class="op">;</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true"></a>  <span class="cf">for</span> (<span class="kw">const</span> p <span class="kw">of</span> parts) {</span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true"></a>    <span class="cf">if</span> (<span class="op">!</span>p<span class="op">.</span><span class="fu">startsWith</span>(<span class="st">&#39;data: &#39;</span>)) <span class="cf">continue</span><span class="op">;</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true"></a>    <span class="kw">const</span> evt <span class="op">=</span> <span class="bu">JSON</span><span class="op">.</span><span class="fu">parse</span>(p<span class="op">.</span><span class="fu">slice</span>(<span class="dv">6</span>))<span class="op">;</span></span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true"></a>    <span class="cf">if</span> (evt<span class="op">.</span><span class="at">type</span> <span class="op">===</span> <span class="st">&#39;delta&#39;</span>) <span class="fu">onDelta</span>(evt<span class="op">.</span><span class="at">text</span>)<span class="op">;</span></span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true"></a>    <span class="cf">else</span> <span class="cf">if</span> (evt<span class="op">.</span><span class="at">type</span> <span class="op">===</span> <span class="st">&#39;tool&#39;</span>) <span class="fu">onTool</span>(evt)<span class="op">;</span></span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true"></a>    <span class="cf">else</span> <span class="cf">if</span> (evt<span class="op">.</span><span class="at">type</span> <span class="op">===</span> <span class="st">&#39;done&#39;</span>) final <span class="op">=</span> evt<span class="op">;</span></span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true"></a>  }</span>
+<span id="cb6-18"><a href="#cb6-18" aria-hidden="true"></a>}</span></code></pre></div>
+<h2 id="智能体循环processchat">5.3 智能体循环（<code>processChat</code>）</h2>
+<div class="sourceCode" id="cb7"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true"></a><span class="kw">let</span> round <span class="op">=</span> <span class="dv">0</span><span class="op">,</span> acc <span class="op">=</span> <span class="st">&#39;&#39;</span><span class="op">,</span> logged <span class="op">=</span> []<span class="op">;</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true"></a><span class="cf">while</span> (round <span class="op">&lt;</span> <span class="dv">3</span>) {</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true"></a>  <span class="kw">const</span> tools <span class="op">=</span> useTools <span class="op">&amp;&amp;</span> round <span class="op">&lt;</span> <span class="dv">2</span> <span class="op">?</span> TOOLS <span class="op">:</span> <span class="kw">null</span><span class="op">;</span>   <span class="co">// 第 3 轮强制出文本</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true"></a>  <span class="kw">const</span> r <span class="op">=</span> <span class="cf">await</span> <span class="fu">streamOnce</span>(messages<span class="op">,</span> { tools<span class="op">,</span> <span class="dt">onDelta</span><span class="op">:</span> t <span class="kw">=&gt;</span> { acc <span class="op">+=</span> t<span class="op">;</span> emit<span class="op">.</span><span class="fu">delta</span>(t)<span class="op">;</span> } })<span class="op">;</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true"></a>  <span class="cf">if</span> (r<span class="op">.</span><span class="at">toolCalls</span><span class="op">.</span><span class="at">length</span> <span class="op">&amp;&amp;</span> tools) {</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true"></a>    messages<span class="op">.</span><span class="fu">push</span>({ <span class="dt">role</span><span class="op">:</span> <span class="st">&#39;assistant&#39;</span><span class="op">,</span> <span class="dt">content</span><span class="op">:</span> r<span class="op">.</span><span class="at">content</span> <span class="op">||</span> <span class="st">&#39;&#39;</span><span class="op">,</span> <span class="dt">tool_calls</span><span class="op">:</span> r<span class="op">.</span><span class="at">toolCalls</span> })<span class="op">;</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true"></a>    <span class="cf">for</span> (<span class="kw">const</span> tc <span class="kw">of</span> r<span class="op">.</span><span class="at">toolCalls</span>) {</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true"></a>      <span class="kw">const</span> args <span class="op">=</span> <span class="fu">safeParse</span>(tc<span class="op">.</span><span class="at">arguments</span>)<span class="op">;</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true"></a>      emit<span class="op">.</span><span class="fu">tool</span>(tc<span class="op">.</span><span class="at">name</span><span class="op">,</span> <span class="st">&#39;start&#39;</span>)<span class="op">;</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true"></a>      <span class="kw">const</span> out <span class="op">=</span> <span class="fu">execTool</span>(tc<span class="op">.</span><span class="at">name</span><span class="op">,</span> args<span class="op">,</span> ctx)<span class="op">;</span>          <span class="co">// 同步、确定性</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true"></a>      emit<span class="op">.</span><span class="fu">tool</span>(tc<span class="op">.</span><span class="at">name</span><span class="op">,</span> <span class="st">&#39;done&#39;</span><span class="op">,</span> out<span class="op">.</span><span class="at">summary</span>)<span class="op">;</span></span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true"></a>      messages<span class="op">.</span><span class="fu">push</span>({ <span class="dt">role</span><span class="op">:</span> <span class="st">&#39;tool&#39;</span><span class="op">,</span> <span class="dt">tool_call_id</span><span class="op">:</span> tc<span class="op">.</span><span class="at">id</span><span class="op">,</span> <span class="dt">content</span><span class="op">:</span> <span class="bu">JSON</span><span class="op">.</span><span class="fu">stringify</span>(out) })<span class="op">;</span></span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true"></a>    }</span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true"></a>    round<span class="op">++;</span> <span class="cf">continue</span><span class="op">;</span></span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true"></a>  }</span>
+<span id="cb7-16"><a href="#cb7-16" aria-hidden="true"></a>  <span class="cf">break</span><span class="op">;</span></span>
+<span id="cb7-17"><a href="#cb7-17" aria-hidden="true"></a>}</span></code></pre></div>
+<p><code>execTool</code> 全部是同步纯函数式实现：<code>search_food</code> 复用 <code>retrieveFoods</code>；<code>calc_daily_target</code> 用 Mifflin-St Jeor（男：<code>10W + 6.25H − 5A + 5</code>，女：<code>− 161</code>）再乘活动系数并按目标调整；<code>log_meal</code> 写入本次会话的 <code>ctx.logged</code> 并累加今日总量。</p>
+<h2 id="前端交互实现">5.4 前端交互实现</h2>
+<ul>
+<li><strong>状态机</strong>：<code>startAiBubble()</code> 建气泡 → <code>showThinking()</code> 显示思考 → <code>emit.tool</code> 更新状态条 → <code>onDelta</code> 逐字渲染 → 收尾 <code>pushAiLog()</code> 写入档案；</li>
+<li><strong>渲染</strong>：<code>renderMarkdown()</code> 支持粗体、列表、表格、标题，AI 输出的结构可以正常呈现；</li>
+<li><strong>节流</strong>：<code>innerHTML</code> 每 80ms 更新一次，避免逐字重排；</li>
+<li><strong>错误边界</strong>：<code>streamPost</code> 内部区分 <code>AbortError</code>（超时，提示「响应超时，请重试」）与其他异常（提示「连接不上服务，请稍后再试」），并统一返回 <code>{ reply, kcal, food, failed }</code>，调用方按 <code>failed</code> 决定是否渲染建议。</li>
+</ul>
+<h2 id="档案与记录">5.5 档案与记录</h2>
+<ul>
+<li>建档页把表单写入 <code>localStorage</code> 的 <code>profile</code>，工作台启动时读取；</li>
+<li>每次 <code>done</code> 事件带回 <code>kcal</code> / <code>food</code>，前端按日期与餐次写入 <code>foodLog</code>，并刷新热量进度条与三餐列表；</li>
+<li>历史记录按天分组，可回看当天明细；</li>
+<li>日报 / 周报由 <code>action: &quot;report&quot;</code> 触发，把最近记录摘要拼进提示词，让模型做归纳与建议。</li>
+</ul>
+<hr />
+<h1 id="六测试与部署">六、测试与部署</h1>
+<h2 id="测试策略">6.1 测试策略</h2>
+<table>
+<colgroup>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th>层级</th>
+<th>方法</th>
+<th>覆盖</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>单元</td>
+<td>Node 脚本直调 <code>retrieveFoods</code></td>
+<td>5 条 query 的检索命中正确性、闲聊不误命中</td>
+</tr>
+<tr class="even">
+<td>集成</td>
+<td>Mock 上游（模拟 SSE + tool_calls）→ 真实 <code>server.js</code></td>
+<td>Agent 循环、事件顺序、<code>done</code> 字段完整性</td>
+</tr>
+<tr class="odd">
+<td>端到端</td>
+<td>前端 <code>streamPost</code> 抽离后在 Node 中跑真实 SSE</td>
+<td>SSE 解析器、事件分发、返回值结构</td>
+</tr>
+<tr class="even">
+<td>安全</td>
+<td><code>curl</code> 逐个路径探测</td>
+<td><code>server.js</code>/<code>.coze</code>/<code>scripts/*</code> 返回 403，<code>foods.json</code>/<code>chat.html</code> 返回 200</td>
+</tr>
+<tr class="odd">
+<td>部署验收</td>
+<td>线上 <code>/api/health</code> 与页面访问</td>
+<td>服务可用、营养库条数正确</td>
+</tr>
+</tbody>
+</table>
+<h2 id="测试用例与结果">6.2 测试用例与结果</h2>
+<table>
+<colgroup>
+<col style="width: 25%"></col>
+<col style="width: 25%"></col>
+<col style="width: 25%"></col>
+<col style="width: 25%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th>编号</th>
+<th>用例</th>
+<th>预期</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T1</td>
+<td>查询「包子」</td>
+<td>命中包子类条目</td>
+<td>通过</td>
+</tr>
+<tr class="even">
+<td>T2</td>
+<td>查询「奶茶」</td>
+<td>命中奶茶条目并给出糖分提示依据</td>
+<td>通过</td>
+</tr>
+<tr class="odd">
+<td>T3</td>
+<td>查询「炸鸡和可乐」</td>
+<td>同时命中炸鸡、可乐</td>
+<td>通过</td>
+</tr>
+<tr class="even">
+<td>T4</td>
+<td>查询「最近总觉得饿」</td>
+<td>无命中，不注入（闲聊不误触发）</td>
+<td>通过</td>
+</tr>
+<tr class="odd">
+<td>T5</td>
+<td>查询「西兰花和鸡胸肉」</td>
+<td>同时命中西兰花、鸡胸肉</td>
+<td>通过</td>
+</tr>
+<tr class="even">
+<td>T6</td>
+<td>「早饭吃了一个包子」</td>
+<td>不再误命中「米饭」</td>
+<td>通过（已修复）</td>
+</tr>
+<tr class="odd">
+<td>T7</td>
+<td>Mock 上游返回 <code>tool_calls</code></td>
+<td>依次发出 tool(start) → tool(done) → delta → done</td>
+<td>通过</td>
+</tr>
+<tr class="even">
+<td>T8</td>
+<td><code>done</code> 事件字段</td>
+<td><code>kcal: 690</code>、<code>food: &quot;红烧肉 150g&quot;</code>、<code>tools: [&quot;search_food&quot;,&quot;log_meal&quot;]</code></td>
+<td>通过</td>
+</tr>
+<tr class="odd">
+<td>T9</td>
+<td>前端 <code>streamPost</code> 解析</td>
+<td>4 类事件全部识别，累积文本长度与 <code>done.reply</code> 一致</td>
+<td>通过</td>
+</tr>
+<tr class="even">
+<td>T10</td>
+<td><code>GET /server.js</code></td>
+<td>403</td>
+<td>通过</td>
+</tr>
+<tr class="odd">
+<td>T11</td>
+<td><code>GET /.coze</code>、<code>GET /scripts/start.sh</code></td>
+<td>403</td>
+<td>通过</td>
+</tr>
+<tr class="even">
+<td>T12</td>
+<td><code>GET /foods.json</code>、<code>GET /chat.html</code></td>
+<td>200</td>
+<td>通过</td>
+</tr>
+<tr class="odd">
+<td>T13</td>
+<td>上游 Key 失效（401）</td>
+<td>返回兜底文案，不白屏</td>
+<td>通过</td>
+</tr>
+</tbody>
+</table>
+<h2 id="已知限制">6.3 已知限制</h2>
+<ol type="1">
+<li>营养库为 117 条精编数据，长尾食物（地方菜、包装食品）覆盖不足，需靠模型常识补充并在文案中标注「估算」；</li>
+<li>份量识别依赖视觉模型，称重误差约 ±20%，因此界面统一标注「估算值」；</li>
+<li>数据仅存本地，换设备不同步（隐私优先的取舍，后续可提供可选登录同步）；</li>
+<li>演示环境使用免费额度模型，高峰时段可能排队，已设置超时与兜底。</li>
+</ol>
+<h2 id="部署流程">6.4 部署流程</h2>
+<div class="sourceCode" id="cb8"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true"></a><span class="co"># 1. 确认环境变量（云端在部署配置中注入 ZHIPU_API_KEY）</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true"></a><span class="co"># 2. 部署</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true"></a><span class="ex">coze-dev</span> deploy --source-root . --application-type service --name <span class="st">&quot;叶脉营养AI营养师&quot;</span> --yes</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true"></a><span class="co"># 3. 查询部署状态直到 Succeeded</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true"></a><span class="ex">coze-dev</span> deploy status --app-id <span class="op">&lt;</span>app_id<span class="op">&gt;</span> --deploy-id <span class="op">&lt;</span>deploy_history_id<span class="op">&gt;</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true"></a><span class="co"># 4. 验收</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true"></a><span class="ex">curl</span> https://76c5yp54h3.coze.site/api/health     # <span class="dt">{&quot;ok&quot;:true,&quot;foods&quot;:117}</span></span></code></pre></div>
+<h2 id="提交材料对照">6.5 提交材料对照</h2>
+<table>
+<colgroup>
+<col style="width: 50%"></col>
+<col style="width: 50%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th>提交项</th>
+<th>对应产物</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>代码仓库</td>
+<td>GitHub / Gitee 仓库（含 README、完整 Git 历史、<code>.env.example</code>、<code>package.json</code>、ESLint/Prettier 配置）</td>
+</tr>
+<tr class="even">
+<td>技术文档</td>
+<td><code>docs/技术文档.pdf</code>（本文档，≤30 页）</td>
+</tr>
+<tr class="odd">
+<td>演示视频</td>
+<td><code>docs/演示视频脚本.md</code>（5–8 分钟分镜与口播稿）</td>
+</tr>
+<tr class="even">
+<td>在线演示</td>
+<td><code>https://76c5yp54h3.coze.site</code>（免登录）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="七总结与展望">七、总结与展望</h1>
+<h2 id="工作总结">7.1 工作总结</h2>
+<p>我们做了一个「能查表、会算数、记得住」的 AI 营养师：把营养数据放进本地知识库，把热量计算交给确定性公式，把理解和表达交给大模型，用 Function Calling 把三者串成 Agent 链路，用 SSE 把思考过程摊开给用户看。整个接入层 700 行、零第三方依赖，评审可以逐行读完。</p>
+<h2 id="技术亮点回顾">7.2 技术亮点回顾</h2>
+<ol type="1">
+<li><strong>RAG + Function Calling 双层工具策略</strong>：服务端预检索保证首轮就有事实依据，模型自主调用保证动态补充，二者互补；</li>
+<li><strong>零依赖单文件接入层</strong>：RAG、Agent 循环、SSE、静态服务全部在 Node 原生模块内完成；</li>
+<li><strong>自定义 SSE 四类事件协议</strong>：同时承载文本流与工具状态流，前端可独立渲染「思考」与「查库」过程；</li>
+<li><strong>隐藏标记结构化协议</strong>：不依赖自然语言解析，工具未触发时也能稳定拿到热量与食物摘要。</li>
+</ol>
+<h2 id="后续展望">7.3 后续展望</h2>
+<table>
+<thead>
+<tr class="header">
+<th>方向</th>
+<th>计划</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>知识库扩容</td>
+<td>接入 USDA FoodData Central，把 117 条扩到 8000+ 条，检索层换向量 + 关键词混合</td>
+</tr>
+<tr class="even">
+<td>端侧推理</td>
+<td>探索 WebGPU + 小参数量模型做「离线粗算」，云端只负责生成建议，进一步降本</td>
+</tr>
+<tr class="odd">
+<td>图像更准</td>
+<td>引入份量参照（餐具、手掌），把估算误差压到 ±10%</td>
+</tr>
+<tr class="even">
+<td>个性化</td>
+<td>基于历史记录做周维度的营养缺口分析，主动推送「今天该补什么」</td>
+</tr>
+<tr class="odd">
+<td>社交与留存</td>
+<td>打卡、家庭共享档案、医生端导出报告（PDF）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="八创新点说明">八、创新点说明</h1>
+<h2 id="应用创新点">8.1 应用创新点</h2>
+<ol type="1">
+<li><strong>「拍一下 / 说一句」代替「搜食物 + 称重 + 填表」</strong>：把饮食记录从 3 分钟压到 5 秒——这是慢病管理依从性最关键的一步。</li>
+<li><strong>面向慢病人群的营养字段设计</strong>：不只记热量，而是把 GI（血糖生成指数）和嘌呤写进营养库，直接对应糖尿病与痛风两个高频场景，这是通用热量记录 App 缺失的维度。</li>
+<li><strong>可解释的 AI 过程</strong>：用户能看到「AI 正在查营养库」「正在算每日热量目标」，知道每一个数字从哪里来，而不是黑箱吐出一个数。</li>
+<li><strong>零门槛隐私方案</strong>：不注册、不登录、不上传，健康数据留在本机——解决了健康类应用最常见的信任障碍。</li>
+</ol>
+<h2 id="技术创新点">8.2 技术创新点</h2>
+<ol type="1">
+<li><strong>RAG 与 Function Calling 双层互补的检索架构</strong>：服务端预检索（保证首轮有依据）+ 模型自主调用（保证动态性），并用「检索无结果时明令不许编造」的提示词约束，把幻觉控制在可接受范围。</li>
+<li><strong>零依赖单文件 Agent 接入层</strong>：RAG、三工具 Agent 循环、SSE 流式、静态服务与安全守卫全部在一个 700 行的 Node 原生文件内实现，无框架、无数据库、无第三方包，部署即跑。</li>
+<li><strong>自定义 SSE 四类事件协议（delta / tool / done / error）</strong>：一条流同时承载文本增量与工具状态，前端得以独立渲染「思考—查库—作答」三段式过程，这是通用聊天接口不具备的可解释性设计。</li>
+<li><strong>隐藏标记结构化输出协议</strong>：<code>[[KCAL:..]]</code> / <code>[[FOOD:..]]</code> 由服务端正则剥离后转成结构化字段，工具未触发时仍能稳定拿到本餐热量与食物摘要，形成「工具优先、标记兜底」的双保险。</li>
+<li><strong>可解释的轻量检索算法</strong>：面向 117 条中文食物名设计「完全匹配 / 包含 / 反向包含 / 字符二元组」四级打分，并针对单字别名做了误命中修复，在无向量库、零调用成本的条件下取得可用的检索精确率。</li>
+</ol>
+<hr />
+<p><em>本文档由叶脉营养团队编写。所有营养建议仅用于健康科普与生活方式参考，不构成医疗诊断或治疗方案。</em></p>
+<hr />
+<h1 id="附录">附录</h1>
+<h2 id="附录-a-营养库字段样例">附录 A　营养库字段样例</h2>
+<div class="sourceCode" id="cb9"><pre class="sourceCode json"><code class="sourceCode json"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true"></a><span class="fu">{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;米饭&quot;</span><span class="fu">,</span><span class="dt">&quot;alias&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;白米饭&quot;</span><span class="ot">,</span><span class="st">&quot;大米饭&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;kcal&quot;</span><span class="fu">:</span><span class="dv">116</span><span class="fu">,</span><span class="dt">&quot;protein&quot;</span><span class="fu">:</span><span class="fl">2.6</span><span class="fu">,</span><span class="dt">&quot;carb&quot;</span><span class="fu">:</span><span class="fl">25.9</span><span class="fu">,</span><span class="dt">&quot;fat&quot;</span><span class="fu">:</span><span class="fl">0.3</span><span class="fu">,</span><span class="dt">&quot;gi&quot;</span><span class="fu">:</span><span class="st">&quot;高&quot;</span><span class="fu">,</span><span class="dt">&quot;purine&quot;</span><span class="fu">:</span><span class="st">&quot;低&quot;</span><span class="fu">,</span><span class="dt">&quot;portion&quot;</span><span class="fu">:</span><span class="st">&quot;一碗 200g&quot;</span><span class="fu">,</span><span class="dt">&quot;cat&quot;</span><span class="fu">:</span><span class="st">&quot;主食&quot;</span><span class="fu">}</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true"></a><span class="fu">{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;鸡胸肉&quot;</span><span class="fu">,</span><span class="dt">&quot;alias&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;鸡胸&quot;</span><span class="ot">,</span><span class="st">&quot;鸡脯肉&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;kcal&quot;</span><span class="fu">:</span><span class="dv">133</span><span class="fu">,</span><span class="dt">&quot;protein&quot;</span><span class="fu">:</span><span class="fl">24.6</span><span class="fu">,</span><span class="dt">&quot;carb&quot;</span><span class="fu">:</span><span class="fl">0.6</span><span class="fu">,</span><span class="dt">&quot;fat&quot;</span><span class="fu">:</span><span class="fl">3.2</span><span class="fu">,</span><span class="dt">&quot;gi&quot;</span><span class="fu">:</span><span class="st">&quot;低&quot;</span><span class="fu">,</span><span class="dt">&quot;purine&quot;</span><span class="fu">:</span><span class="st">&quot;中&quot;</span><span class="fu">,</span><span class="dt">&quot;portion&quot;</span><span class="fu">:</span><span class="st">&quot;一块 150g&quot;</span><span class="fu">,</span><span class="dt">&quot;cat&quot;</span><span class="fu">:</span><span class="st">&quot;蛋白&quot;</span><span class="fu">}</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true"></a><span class="fu">{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;西兰花&quot;</span><span class="fu">,</span><span class="dt">&quot;alias&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;绿菜花&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;kcal&quot;</span><span class="fu">:</span><span class="dv">36</span><span class="fu">,</span><span class="dt">&quot;protein&quot;</span><span class="fu">:</span><span class="fl">4.1</span><span class="fu">,</span><span class="dt">&quot;carb&quot;</span><span class="fu">:</span><span class="fl">4.3</span><span class="fu">,</span><span class="dt">&quot;fat&quot;</span><span class="fu">:</span><span class="fl">0.6</span><span class="fu">,</span><span class="dt">&quot;gi&quot;</span><span class="fu">:</span><span class="st">&quot;低&quot;</span><span class="fu">,</span><span class="dt">&quot;purine&quot;</span><span class="fu">:</span><span class="st">&quot;低&quot;</span><span class="fu">,</span><span class="dt">&quot;portion&quot;</span><span class="fu">:</span><span class="st">&quot;一小棵 150g&quot;</span><span class="fu">,</span><span class="dt">&quot;cat&quot;</span><span class="fu">:</span><span class="st">&quot;蔬菜&quot;</span><span class="fu">}</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true"></a><span class="fu">{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;豆浆&quot;</span><span class="fu">,</span><span class="dt">&quot;alias&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;无糖豆浆&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;kcal&quot;</span><span class="fu">:</span><span class="dv">31</span><span class="fu">,</span><span class="dt">&quot;protein&quot;</span><span class="fu">:</span><span class="fl">3.0</span><span class="fu">,</span><span class="dt">&quot;carb&quot;</span><span class="fu">:</span><span class="fl">1.2</span><span class="fu">,</span><span class="dt">&quot;fat&quot;</span><span class="fu">:</span><span class="fl">1.6</span><span class="fu">,</span><span class="dt">&quot;gi&quot;</span><span class="fu">:</span><span class="st">&quot;低&quot;</span><span class="fu">,</span><span class="dt">&quot;purine&quot;</span><span class="fu">:</span><span class="st">&quot;中&quot;</span><span class="fu">,</span><span class="dt">&quot;portion&quot;</span><span class="fu">:</span><span class="st">&quot;一杯 250ml&quot;</span><span class="fu">,</span><span class="dt">&quot;cat&quot;</span><span class="fu">:</span><span class="st">&quot;饮品&quot;</span><span class="fu">}</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true"></a><span class="fu">{</span><span class="dt">&quot;name&quot;</span><span class="fu">:</span><span class="st">&quot;红烧肉&quot;</span><span class="fu">,</span><span class="dt">&quot;alias&quot;</span><span class="fu">:</span><span class="ot">[</span><span class="st">&quot;五花肉&quot;</span><span class="ot">]</span><span class="fu">,</span><span class="dt">&quot;kcal&quot;</span><span class="fu">:</span><span class="dv">460</span><span class="fu">,</span><span class="dt">&quot;protein&quot;</span><span class="fu">:</span><span class="fl">14.0</span><span class="fu">,</span><span class="dt">&quot;carb&quot;</span><span class="fu">:</span><span class="fl">5.0</span><span class="fu">,</span><span class="dt">&quot;fat&quot;</span><span class="fu">:</span><span class="fl">43.0</span><span class="fu">,</span><span class="dt">&quot;gi&quot;</span><span class="fu">:</span><span class="st">&quot;中&quot;</span><span class="fu">,</span><span class="dt">&quot;purine&quot;</span><span class="fu">:</span><span class="st">&quot;中&quot;</span><span class="fu">,</span><span class="dt">&quot;portion&quot;</span><span class="fu">:</span><span class="st">&quot;一份 150g&quot;</span><span class="fu">,</span><span class="dt">&quot;cat&quot;</span><span class="fu">:</span><span class="st">&quot;菜肴&quot;</span><span class="fu">}</span></span></code></pre></div>
+<p>字段含义：<code>kcal</code> 每 100g 热量（千卡）；<code>protein</code> / <code>carb</code> / <code>fat</code> 为每 100g 克数；<code>gi</code> 血糖生成指数等级（低/中/高）；<code>purine</code> 嘌呤等级（低/中/高）；<code>portion</code> 常见份量用于把「一个」「一杯」折算成克数；<code>cat</code> 分类。</p>
+<h2 id="附录-b-系统提示词结构">附录 B　系统提示词结构</h2>
+<pre><code>【第 1 段 · 角色与风格】
+你是「叶脉营养」的 AI 营养师……回答不超过 300 字，口语化，先给结论再给理由……
+
+【第 2 段 · 用户档案】
+身高 175cm，体重 70kg，28 岁，男，目标：减脂，疾病标签：高尿酸
+
+【第 3 段 · 本地营养库检索结果（RAG）】
+- 红烧肉（每100g）：460 kcal；蛋白 14g、碳水 5g、脂肪 43g；GI 中；嘌呤 中；常见份量 一份 150g
+- 米饭（每100g）：116 kcal；蛋白 2.6g、碳水 25.9g、脂肪 0.3g；GI 高；嘌呤 低；常见份量 一碗 200g
+（要求：涉及热量与营养素时优先引用以上数据；本轮无检索结果时不得编造数值）
+
+【第 4 段 · 工具使用（Function Calling）】
+- search_food：需要更多食物数据时调用
+- calc_daily_target：需要计算每日目标热量时调用
+- log_meal：用户描述吃了什么时，必须调用它写入当日记录
+
+【第 5 段 · 安全边界】
+不做疾病诊断，不替代医生；涉及用药、急性症状、孕期与儿童营养，一律建议就医。</code></pre>
+<h2 id="附录-c-接口请求与响应示例">附录 C　接口请求与响应示例</h2>
+<p><strong>请求</strong></p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true"></a><span class="ex">curl</span> -N -X POST https://76c5yp54h3.coze.site/api/chat <span class="kw">\</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true"></a>  <span class="ex">-H</span> <span class="st">&#39;Content-Type: application/json&#39;</span> <span class="kw">\</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true"></a>  <span class="ex">-d</span> <span class="st">&#39;{</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true"></a><span class="st">    &quot;message&quot;: &quot;中午吃了一份红烧肉和一碗米饭&quot;,</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true"></a><span class="st">    &quot;profile&quot;: {&quot;height&quot;:175,&quot;weight&quot;:70,&quot;age&quot;:28,&quot;sex&quot;:&quot;male&quot;,&quot;goal&quot;:&quot;减脂&quot;,&quot;diseases&quot;:[&quot;高尿酸&quot;]},</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true"></a><span class="st">    &quot;history&quot;: []</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true"></a><span class="st">  }&#39;</span></span></code></pre></div>
+<p><strong>响应（SSE，节选）</strong></p>
+<pre><code>data: {&quot;type&quot;:&quot;tool&quot;,&quot;name&quot;:&quot;search_food&quot;,&quot;label&quot;:&quot;正在查营养库…&quot;,&quot;status&quot;:&quot;start&quot;}
+
+data: {&quot;type&quot;:&quot;tool&quot;,&quot;name&quot;:&quot;search_food&quot;,&quot;label&quot;:&quot;正在查营养库…&quot;,&quot;status&quot;:&quot;done&quot;,&quot;detail&quot;:&quot;命中 2 条&quot;}
+
+data: {&quot;type&quot;:&quot;tool&quot;,&quot;name&quot;:&quot;log_meal&quot;,&quot;label&quot;:&quot;正在写入今日记录…&quot;,&quot;status&quot;:&quot;start&quot;}
+
+data: {&quot;type&quot;:&quot;tool&quot;,&quot;name&quot;:&quot;log_meal&quot;,&quot;label&quot;:&quot;正在写入今日记录…&quot;,&quot;status&quot;:&quot;done&quot;,&quot;detail&quot;:&quot;今日累计 690 kcal&quot;}
+
+data: {&quot;type&quot;:&quot;delta&quot;,&quot;text&quot;:&quot;这一餐约 690 kcal，&quot;}
+
+data: {&quot;type&quot;:&quot;delta&quot;,&quot;text&quot;:&quot;蛋白质够，但脂肪偏高（红烧肉 150g 就占了一半）。&quot;}
+
+data: {&quot;type&quot;:&quot;done&quot;,&quot;reply&quot;:&quot;这一餐约 690 kcal……&quot;,&quot;kcal&quot;:690,&quot;food&quot;:&quot;红烧肉 150g + 米饭 200g&quot;,&quot;tools&quot;:[&quot;search_food&quot;,&quot;log_meal&quot;]}</code></pre>
+<h2 id="附录-d-提交材料对照清单">附录 D　提交材料对照清单</h2>
+<table>
+<colgroup>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+<col style="width: 33%"></col>
+</colgroup>
+<thead>
+<tr class="header">
+<th>赛道要求</th>
+<th>交付物</th>
+<th>位置</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>代码仓库（GitHub/Gitee Public）</td>
+<td>完整源码 + 提交历史</td>
+<td>仓库根目录</td>
+</tr>
+<tr class="even">
+<td>README（介绍 / 架构 / 运行指南 / 团队信息）</td>
+<td><code>README.md</code></td>
+<td>根目录</td>
+</tr>
+<tr class="odd">
+<td>代码规范与有效注释</td>
+<td>ESLint + Prettier 配置、分节注释</td>
+<td><code>eslint.config.mjs</code>、<code>.prettierrc</code>、<code>server.js</code></td>
+</tr>
+<tr class="even">
+<td>环境配置（变量模板 + 依赖清单）</td>
+<td><code>.env.example</code>、<code>package.json</code></td>
+<td>根目录</td>
+</tr>
+<tr class="odd">
+<td>技术文档 PDF（≤30 页）</td>
+<td><code>技术文档.pdf</code></td>
+<td><code>docs/</code></td>
+</tr>
+<tr class="even">
+<td>演示视频（5–8 分钟，1080p）</td>
+<td>分镜与口播稿</td>
+<td><code>docs/演示视频脚本.md</code></td>
+</tr>
+<tr class="odd">
+<td>在线演示地址</td>
+<td>https://76c5yp54h3.coze.site</td>
+<td>免登录</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>
