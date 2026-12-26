@@ -585,6 +585,13 @@ function serveStatic(res, pathname) {
   try { rel = decodeURIComponent(rel); } catch (e) { /* ignore */ }
   const filePath = path.join(ROOT, path.normalize(rel));
   if (!filePath.startsWith(ROOT)) { res.writeHead(403); res.end('forbidden'); return; }
+  /* 安全：源码、配置、脚本一律不对外暴露（里面有 API Key） */
+  const base = path.basename(filePath).toLowerCase();
+  if (base === 'server.js' || base.charAt(0) === '.' || rel.indexOf('/scripts/') === 0) {
+    res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
+    res.end('403 Forbidden');
+    return;
+  }
   fs.readFile(filePath, (err, buf) => {
     if (err) {
       res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
