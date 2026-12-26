@@ -13,6 +13,19 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
+/* 轻量 .env 加载（零依赖）：把 ZHIPU_API_KEY 写在同目录 .env 即可，.env 已被 .gitignore 忽略且禁止公网访问 */
+(function loadEnv() {
+  const envFile = path.join(__dirname, '.env');
+  if (!fs.existsSync(envFile)) return;
+  fs.readFileSync(envFile, 'utf8')
+    .split(/\r?\n/)
+    .forEach(function (line) {
+      const m = line.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
+      if (!m) return;
+      if (process.env[m[1]] === undefined) process.env[m[1]] = m[2].replace(/^['"]|['"]$/g, '');
+    });
+})();
+
 const PORT = Number(process.env.DEPLOY_RUN_PORT || process.env.PORT || 3000);
 const ROOT = __dirname;
 
